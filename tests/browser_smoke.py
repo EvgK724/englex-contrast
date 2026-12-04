@@ -106,6 +106,10 @@ def listen(page, group):
             arg=filename,
             timeout=15000,
         )
+        src, elapsed, duration = page.evaluate(
+            "[lastPlayedAudio.currentSrc, lastPlayedAudio.currentTime, lastPlayedAudio.duration]"
+        )
+        print(f"Played {src} at {elapsed:.2f}s of {duration:.2f}s", flush=True)
 
 
 def catalog_and_detail(page, url, preview):
@@ -149,6 +153,10 @@ def catalog_and_detail(page, url, preview):
     expect(status).to_have_attribute("data-state", "incomplete" if preview else "ready", timeout=90000)
     expected_clips = 2 * sum(len(item["words"]) for item in groups)
     expect(status).to_contain_text(f"{0 if preview else expected_clips} из {expected_clips}")
+    scope = page.evaluate("async () => (await navigator.serviceWorker.ready).scope")
+    assert scope == page.evaluate("new URL('.', location.href).href"), scope
+    print(f"PASS {len(groups)} groups, recommendations, bilingual search, navigation and "
+          f"layout at 320/390/430px. Service worker scope {scope}. {status.inner_text()}", flush=True)
     return group
 
 
@@ -172,9 +180,13 @@ def run(args):
         finally:
             online.close()
         if args.preview:
-            print("PASS catalog, search, routing, layout and incomplete-preview status")
+            print("PASS incomplete-preview status", flush=True)
+            return
+        if args.online_only:
+            print(f"PASS {args.browser} online checks. Cold offline relaunch is a separate test.", flush=True)
             return
 
+        print(f"Restarting {args.browser} with its saved profile and networking disabled", flush=True)
         offline = start()
         try:
             offline.set_offline(True)
@@ -185,7 +197,7 @@ def run(args):
             layout(page, 390)
         finally:
             offline.close()
-        print("PASS catalog, search, routing, layout, word/example playback and cold offline relaunch")
+        print(f"PASS {args.browser} cold offline relaunch and word/example playback", flush=True)
 
 
 if __name__ == "__main__":
@@ -194,4 +206,6 @@ if __name__ == "__main__":
     parser.add_argument("--browser", choices=("chromium", "webkit"), default="chromium")
     parser.add_argument("--executable", help="Optional installed browser executable")
     parser.add_argument("--preview", action="store_true", help="Test an intentionally audio-incomplete development build")
+    parser.add_argument("--online-only", action="store_true",
+                        help="Run online catalog, audio and service worker checks; leave cold relaunch to a separate test")
     run(parser.parse_args())

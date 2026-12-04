@@ -50,10 +50,17 @@ jobs:
         run: python tools/ryan_audio.py
       - name: Build the complete offline package
         run: python tools/build.py
+      - name: Save verified recordings
+        uses: actions/cache/save@v6
+        if: steps.restore.outputs.cache-hit != 'true'
+        with:
+          path: audio/
+          key: ryan-v1-${{ hashFiles('tools/ryan_audio.py','tools/requirements-audio.txt','data/groups.json','data/ryan-plan.json') }}
       - name: Install browsers for the pre-publication check
         run: |
           python -m pip install playwright==1.62.0
           python -m playwright install --with-deps chromium webkit
+          sudo apt-get install -y --no-install-recommends python3-gi gir1.2-gtk-3.0 gir1.2-webkit2-4.1 xvfb xauth xdotool gstreamer1.0-plugins-good gstreamer1.0-plugins-base gstreamer1.0-libav
       - name: Check the complete release before staging Pages
         shell: bash
         run: |
@@ -65,13 +72,8 @@ jobs:
           entry=http://127.0.0.1:4317/englex-contrast/
           curl --fail --silent --show-error --retry 8 --retry-connrefused "$entry" --output /dev/null
           python tests/browser_smoke.py "$entry" --browser chromium
-          python tests/browser_smoke.py "$entry" --browser webkit
-      - name: Save verified recordings
-        uses: actions/cache/save@v6
-        if: steps.restore.outputs.cache-hit != 'true'
-        with:
-          path: audio/
-          key: ryan-v1-${{ hashFiles('tools/ryan_audio.py','tools/requirements-audio.txt','data/groups.json','data/ryan-plan.json') }}
+          python tests/browser_smoke.py "$entry" --browser webkit --online-only
+          xvfb-run -a /usr/bin/python3 tests/webkit_offline.py dist
       - id: release
         name: Identify release for its post-deployment check
         run: |
@@ -136,4 +138,8 @@ jobs:
       - name: Check search, playback and offline launch
         env:
           PAGE_URL: ${{ needs.publish.outputs.page_url }}
-        run: python tests/browser_smoke.py "$PAGE_URL" --browser "${{ matrix.browser }}"
+        shell: bash
+        run: |
+          args=()
+          if [[ "${{ matrix.browser }}" == webkit ]]; then args+=(--online-only); fi
+          python tests/browser_smoke.py "$PAGE_URL" --browser "${{ matrix.browser }}" "${args[@]}"
