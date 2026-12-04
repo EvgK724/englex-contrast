@@ -20,6 +20,7 @@ SOURCES = {
 LEVELS = {"A1", "A2", "B1", "B2", "C1", "C2"}
 # Matching the spelling alone would accept these two distinct Pocket senses if swapped.
 REVIEWED_SENSES = {
+    ("transform-turn-into-convert", "turn into"): "2b478c80d9df1bde33a7",
     ("refuse-decline-deny", "decline"): "17136e7d8015e601fa2d",
     ("decrease-decline", "decline"): "d64b89411ab1b4d3a9bc",
 }
