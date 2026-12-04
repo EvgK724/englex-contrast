@@ -1,0 +1,139 @@
+name: Publish English Contrast
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: english-contrast-pages
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 50
+    outputs:
+      version: ${{ steps.release.outputs.version }}
+      catalog_hash: ${{ steps.release.outputs.catalog_hash }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Check the Ryan recording plan
+        run: |
+          python tools/ryan_audio.py --check-plan
+          python -m unittest discover -s tests -p 'test_ryan_plan.py'
+      - name: Install the Ryan client and audio decoder
+        run: |
+          python -m pip install -r tools/requirements-audio.txt
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Restore previously verified recordings
+        id: restore
+        uses: actions/cache/restore@v6
+        with:
+          path: audio/
+          key: ryan-v1-${{ hashFiles('tools/ryan_audio.py','tools/requirements-audio.txt','data/groups.json','data/ryan-plan.json') }}
+          restore-keys: |
+            ryan-v1-
+      - name: Record the English words and examples
+        run: python tools/ryan_audio.py
+      - name: Build the complete offline package
+        run: python tools/build.py
+      - name: Install browsers for the pre-publication check
+        run: |
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium webkit
+      - name: Check the complete release before staging Pages
+        shell: bash
+        run: |
+          site=$(mktemp -d)
+          ln -s "$GITHUB_WORKSPACE/dist" "$site/englex-contrast"
+          python -m http.server 4317 --bind 127.0.0.1 --directory "$site" > "$RUNNER_TEMP/contrast-http.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          entry=http://127.0.0.1:4317/englex-contrast/
+          curl --fail --silent --show-error --retry 8 --retry-connrefused "$entry" --output /dev/null
+          python tests/browser_smoke.py "$entry" --browser chromium
+          python tests/browser_smoke.py "$entry" --browser webkit
+      - name: Save verified recordings
+        uses: actions/cache/save@v6
+        if: steps.restore.outputs.cache-hit != 'true'
+        with:
+          path: audio/
+          key: ryan-v1-${{ hashFiles('tools/ryan_audio.py','tools/requirements-audio.txt','data/groups.json','data/ryan-plan.json') }}
+      - id: release
+        name: Identify release for its post-deployment check
+        run: |
+          for catalog in dist/_releases/*/catalog.json; do
+            version=$(basename "$(dirname "$catalog")")
+            echo "version=$version" >> "$GITHUB_OUTPUT"
+            echo "catalog_hash=$(sha256sum "$catalog" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          done
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  publish:
+    needs: build
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - id: deployment
+        uses: actions/deploy-pages@v5
+      - name: Verify the public entry point and every recording
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          RELEASE: ${{ needs.build.outputs.version }}
+          CATALOG_HASH: ${{ needs.build.outputs.catalog_hash }}
+        run: python3 tools/verify_live.py "$PAGE_URL" "$RELEASE" "$CATALOG_HASH"
+
+  browser-check:
+    name: Public PWA in ${{ matrix.browser }}
+    needs: publish
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install the browser
+        run: |
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps "${{ matrix.browser }}"
+      - name: Check search, playback and offline launch
+        env:
+          PAGE_URL: ${{ needs.publish.outputs.page_url }}
+        run: python tests/browser_smoke.py "$PAGE_URL" --browser "${{ matrix.browser }}"

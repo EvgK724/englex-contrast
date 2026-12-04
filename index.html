@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10171b">
+  <meta name="description" content="Близкие английские слова в разных ситуациях. Сравните смысл, примеры и британское произношение.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Похожие слова">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="icon" href="./assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Похожие слова · English Contrast</title>
+  <script src="./app.js" defer></script>
+  <script src="./offline.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="./" aria-label="English Contrast — на главную">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+        <span lang="en">English Contrast</span>
+      </a>
+      <a class="offline-link" href="#offline">
+        <span class="offline-icon" aria-hidden="true"></span> Офлайн-доступ
+      </a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="wrap">
+    <div id="home">
+      <section class="hero" aria-labelledby="home-title">
+        <div class="hero-copy">
+          <h1 id="home-title">Похожие <em>слова</em></h1>
+          <p>Как выбрать английское слово по ситуации? Сравните примеры и послушайте, как они звучат.</p>
+          <a class="primary" href="#catalog">К сравнениям <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="landscape">
+          <img src="./assets/paths.webp" alt="Две тропы расходятся среди холмов в лунном свете." width="1300" height="433" fetchpriority="high">
+        </div>
+      </section>
+      <section id="catalog" class="catalog" aria-labelledby="catalog-title" tabindex="-1">
+        <div class="catalog-heading">
+          <h2 id="catalog-title">Группы слов</h2>
+          <span id="result-count" role="status"></span>
+        </div>
+        <div class="tools">
+          <div class="search">
+            <label for="search" class="sr">Поиск по английскому слову или переводу</label>
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="search" type="search" autocomplete="off" placeholder="Слово или перевод">
+            <button id="clear-search" type="button" class="clear" aria-label="Очистить поиск" hidden>×</button>
+          </div>
+          <div id="filters" class="levels" role="group" aria-label="Уровень английского"></div>
+        </div>
+        <div id="groups">
+          <section id="recommended-section" class="catalog-section" aria-labelledby="recommended-title" hidden>
+            <h3 id="recommended-title">Рекомендуемые</h3>
+            <div id="recommended-groups" class="groups"></div>
+          </section>
+          <div id="other-section" class="catalog-section" hidden>
+            <h3 id="other-title">Другие группы</h3>
+            <div id="other-groups" class="groups"></div>
+          </div>
+        </div>
+        <div id="catalog-message" class="message" role="status">Загружаем группы слов…</div>
+        <button class="text-button" id="catalog-action" type="button" hidden>Повторить загрузку</button>
+        <noscript>Для поиска и прослушивания слов включите JavaScript в браузере.</noscript>
+      </section>
+    </div>
+    <section id="detail" class="detail" aria-labelledby="group-title" hidden>
+      <a href="#catalog" id="back-to-catalog" class="back-link"><span aria-hidden="true">←</span> Все группы</a>
+      <div id="group-content"></div>
+      <p id="audio-status" class="audio-status" role="status"></p>
+    </section>
+  </main>
+
+  <footer id="offline" tabindex="-1">
+    <div class="wrap footer-inner">
+      <span class="offline-heading"><span class="offline-icon" aria-hidden="true"></span> Офлайн-доступ</span>
+      <span id="offline-status" role="status" aria-live="polite">Проверяем офлайн-копию…</span>
+      <button id="offline-retry" type="button" hidden>Повторить загрузку</button>
+    </div>
+  </footer>
+</body>
+</html>

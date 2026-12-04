@@ -1,0 +1,566 @@
+[
+  {
+    "id": "fun-funny",
+    "level": "A1",
+    "title": "Весело или смешно?",
+    "decision": "Если вам понравилось занятие, скажите, что это было fun. Если оно вызвало смех, подойдёт funny.",
+    "caveat": "Игра может быть и fun, и funny. В первом случае вы захотите сыграть ещё, во втором вспоминаете, что вас рассмешило.",
+    "words": [
+      {
+        "id": "bbe486cb8d8db746928a",
+        "en": "fun",
+        "ru": "удовольствие от того, что делаешь",
+        "usage": "have fun · be fun",
+        "example": "We had fun making a cake together.",
+        "translation": "Нам было весело вместе печь торт."
+      },
+      {
+        "id": "cb12594def7d7690464e",
+        "en": "funny",
+        "ru": "смешной, вызывающий улыбку",
+        "usage": "a funny face · a funny story",
+        "example": "Mum drew a funny face on the cake.",
+        "translation": "Мама нарисовала на торте смешную рожицу."
+      }
+    ]
+  },
+  {
+    "id": "friendly-kind",
+    "level": "A1",
+    "title": "Приветливость и доброта",
+    "decision": "Friendly описывает, как человек встречает вас и ведёт разговор. Kind подходит, когда он проявляет заботу.",
+    "caveat": "Улыбка может быть и friendly, и kind. Первое слово подчёркивает готовность общаться, второе — тепло и участие.",
+    "words": [
+      {
+        "id": "f7cba18b160b88b2e12e",
+        "en": "friendly",
+        "ru": "приветливый, располагающий к общению",
+        "usage": "a friendly neighbour · friendly to visitors",
+        "example": "Our new neighbour was friendly and stopped to say hello.",
+        "translation": "Наш новый сосед оказался приветливым и остановился поздороваться."
+      },
+      {
+        "id": "3192a2e84a11d69b8281",
+        "en": "kind",
+        "ru": "добрый, готовый помочь",
+        "usage": "kind to someone · kind of you to help",
+        "example": "It was kind of him to carry my bags upstairs.",
+        "translation": "Как мило с его стороны, что он помог мне отнести сумки наверх."
+      }
+    ]
+  },
+  {
+    "id": "borrow-lend",
+    "level": "A2",
+    "title": "Одолжить у кого или кому?",
+    "decision": "Тот, кто берёт вещь на время, использует borrow. Тот, кто даёт её на время, использует lend.",
+    "caveat": "Можно описать одну передачу вещи любым из этих глаголов. Проверьте, кто подлежащее в вашей фразе — тот, кто берёт, или тот, кто даёт.",
+    "words": [
+      {
+        "id": "8577a979258a13e27c55",
+        "en": "borrow",
+        "ru": "взять у кого-то и потом вернуть",
+        "usage": "borrow a charger from a friend",
+        "example": "Could I borrow your charger until lunch?",
+        "translation": "Можно я возьму твою зарядку до обеда?"
+      },
+      {
+        "id": "a5655fa2beb8716c9558",
+        "en": "lend",
+        "ru": "дать кому-то во временное пользование",
+        "usage": "lend someone a charger · lend it to someone",
+        "example": "Sure, I can lend you the one in my bag.",
+        "translation": "Конечно, могу одолжить тебе ту, что у меня в сумке."
+      }
+    ]
+  },
+  {
+    "id": "look-for-find-find-out",
+    "level": "A2",
+    "title": "Поиск вещи и поиск ответа",
+    "decision": "Look for описывает сам поиск. Find подходит, когда пропажа нашлась. Find out вводит информацию, которую удалось узнать.",
+    "caveat": "Find и find out могут вводить вывод через that. Если вы нашли физический предмет, назовите его сразу после find.",
+    "words": [
+      {
+        "id": "0b77f567d2d0626483af",
+        "en": "look for",
+        "ru": "искать вещь или человека",
+        "usage": "look for your keys · look for someone",
+        "example": "I looked for my suitcase on the luggage belt.",
+        "translation": "Я искал свой чемодан на багажной ленте."
+      },
+      {
+        "id": "70c6826687206ba8e64d",
+        "en": "find",
+        "ru": "обнаружить то, что искали",
+        "usage": "find your suitcase · find a missing key",
+        "example": "A cleaner found my suitcase by the exit.",
+        "translation": "Уборщик нашёл мой чемодан у выхода."
+      },
+      {
+        "id": "86da5099f0a834ebdc70",
+        "en": "find out",
+        "ru": "разузнать, что произошло",
+        "usage": "find out why · find out what happened",
+        "example": "At the desk, I found out why my suitcase was there.",
+        "translation": "На стойке я выяснил, почему мой чемодан оказался там."
+      }
+    ]
+  },
+  {
+    "id": "remember-remind",
+    "level": "B1",
+    "title": "Вспомнить и напомнить",
+    "decision": "Remember описывает то, что вы сами помните или вспомнили сделать. Remind показывает, кто или что помогло другому человеку вспомнить.",
+    "caveat": "Глаголы легко соединить в одном рассказе. После remind назовите человека: remind me to call. После remember можно сразу назвать действие: remember to call.",
+    "words": [
+      {
+        "id": "64d59fc4723c3aaaecac",
+        "en": "remember",
+        "ru": "помнить о деле и вовремя его сделать",
+        "usage": "remember to call · remember the address",
+        "example": "I remembered to buy the tickets before the price went up.",
+        "translation": "Я не забыл купить билеты до повышения цены."
+      },
+      {
+        "id": "c3bd7eab17b71c402ef9",
+        "en": "remind",
+        "ru": "подсказать человеку, о чём он мог забыть",
+        "usage": "remind someone to call · remind someone about a booking",
+        "example": "It was your message that reminded me to buy the tickets.",
+        "translation": "Именно твоё сообщение напомнило мне купить билеты."
+      }
+    ]
+  },
+  {
+    "id": "empty-vacant-deserted",
+    "level": "B1",
+    "title": "Пустое место",
+    "decision": "Empty описывает отсутствие людей или вещей. Vacant — место, которое никто не занимает. Deserted передаёт впечатление от места, где почти никого нет.",
+    "caveat": "Комната бывает и empty, и vacant. Для empty важно, что вы в ней видите, для vacant — занята ли она. Меблированный номер вполне может быть vacant.",
+    "words": [
+      {
+        "id": "5af235b54f721ff8db05",
+        "en": "empty",
+        "ru": "пустой внутри, без людей или содержимого",
+        "usage": "an empty room · an empty drawer",
+        "example": "The guesthouse fridge was empty when we arrived.",
+        "translation": "Когда мы приехали, холодильник в гостевом доме был пуст."
+      },
+      {
+        "id": "d8bc8511a9fa813cb7a3",
+        "en": "vacant",
+        "ru": "свободный для нового жильца или посетителя",
+        "usage": "a vacant room · a vacant seat",
+        "example": "The owner had one vacant room upstairs.",
+        "translation": "У хозяина оставалась одна свободная комната наверху."
+      },
+      {
+        "id": "161dc0f3616c57d58c03",
+        "en": "deserted",
+        "ru": "безлюдный, непривычно тихий",
+        "usage": "a deserted street · a deserted beach",
+        "example": "Outside the guesthouse, the main street was deserted.",
+        "translation": "Снаружи, у гостевого дома, главная улица была безлюдна."
+      }
+    ]
+  },
+  {
+    "id": "look-at-stare-observe",
+    "level": "B1",
+    "title": "Как мы смотрим",
+    "decision": "Look at подходит, чтобы направить взгляд. Stare подчёркивает долгий, пристальный взгляд. Observe выбирают, когда следят за поведением или ходом событий.",
+    "caveat": "За лисой можно наблюдать и одновременно смотреть на неё не отрываясь. Stare at передаёт характер взгляда, observe — цель наблюдения. После observe предлог at не нужен.",
+    "words": [
+      {
+        "id": "3c2eddc5c256b4186e8a",
+        "en": "look at",
+        "ru": "посмотреть на что-то",
+        "usage": "look at the screen · look at someone",
+        "example": "Look at the fox by the gate.",
+        "translation": "Посмотри на лису у калитки."
+      },
+      {
+        "id": "7927369c501f3d993595",
+        "en": "stare",
+        "ru": "уставиться, смотреть не отрываясь",
+        "usage": "stare at someone · stare in disbelief",
+        "example": "For a full minute, we just stared at the fox.",
+        "translation": "Целую минуту мы просто смотрели на лису, не отрывая глаз."
+      },
+      {
+        "id": "08b63fe04ed8b83f3f09",
+        "en": "observe",
+        "ru": "наблюдать за кем-то или чем-то",
+        "usage": "observe an animal · observe how it behaves",
+        "example": "From the kitchen window, we observed how the fox opened the gate.",
+        "translation": "Из кухонного окна мы наблюдали, как лиса открывала калитку."
+      }
+    ]
+  },
+  {
+    "id": "trip-journey-voyage",
+    "level": "B1",
+    "title": "Поездка или путь",
+    "decision": "Trip охватывает поездку целиком, включая дела или отдых на месте. Journey выделяет дорогу из одного места в другое. Voyage часто обозначает долгое путешествие по морю.",
+    "caveat": "О морском переходе можно сказать и journey, и voyage. Voyage подчёркивает само плавание и чаще встречается в рассказах о дальних маршрутах.",
+    "words": [
+      {
+        "id": "d23b31dec60f9fa4397b",
+        "en": "trip",
+        "ru": "поездка в целом",
+        "usage": "a business trip · a trip to Iceland",
+        "example": "We took a trip to Iceland last summer.",
+        "translation": "Прошлым летом мы съездили в Исландию."
+      },
+      {
+        "id": "d787175ad97261fc08c1",
+        "en": "journey",
+        "ru": "путь от отправления до прибытия",
+        "usage": "a long journey · the journey from A to B",
+        "example": "The journey from our flat to the ferry terminal took six hours.",
+        "translation": "Дорога от нашей квартиры до паромного терминала заняла шесть часов."
+      },
+      {
+        "id": "e232f38595d925b1d0db",
+        "en": "voyage",
+        "ru": "дальнее путешествие, часто морское",
+        "usage": "a sea voyage · a voyage across the Atlantic",
+        "example": "During the voyage to Iceland, we saw whales from the deck.",
+        "translation": "Во время плавания в Исландию мы увидели с палубы китов."
+      }
+    ]
+  },
+  {
+    "id": "fare-fee-rate",
+    "level": "B1",
+    "title": "Сколько стоит услуга",
+    "decision": "Fare — цена проезда. Fee — плата за услугу, участие или доступ. Rate называют тариф, например цену за час или расценку для определённой группы.",
+    "caveat": "Стоимость билета можно описать и через fare, и через rate. Fare называет саму плату за поездку, а rate помогает сравнить тарифы.",
+    "words": [
+      {
+        "id": "b291d0a586d6211b1a75",
+        "en": "fare",
+        "ru": "плата за проезд",
+        "usage": "a bus fare · pay the full fare",
+        "example": "We paid the ferry fare when we boarded.",
+        "translation": "Мы заплатили за проезд при посадке на паром."
+      },
+      {
+        "id": "7b1bd457f6addbe09775",
+        "en": "fee",
+        "ru": "плата за отдельную услугу или право",
+        "usage": "a booking fee · an entrance fee",
+        "example": "There was a small fee for taking our bikes on board.",
+        "translation": "За провоз велосипедов нужно было немного доплатить."
+      },
+      {
+        "id": "7e78b5b96ccf5e988c28",
+        "en": "rate",
+        "ru": "тариф, установленная расценка",
+        "usage": "an hourly rate · a reduced rate for groups",
+        "example": "The ferry company offers a lower rate for groups of ten or more.",
+        "translation": "У паромной компании есть льготный тариф для групп от десяти человек."
+      }
+    ]
+  },
+  {
+    "id": "salary-wage-income",
+    "level": "B1",
+    "title": "Зарплата и общий доход",
+    "decision": "Salary — оклад сотрудника, часто указываемый за год. Wage удобно для оплаты, которую считают по часам или сменам. Income может включать и зарплату, и другие поступления.",
+    "caveat": "И salary, и wages переводятся как «зарплата». Годовой оклад могут перечислять каждую неделю, поэтому по одной лишь частоте выплат эти слова не различить.",
+    "words": [
+      {
+        "id": "4e8b36c526f5308d61d3",
+        "en": "salary",
+        "ru": "оклад за работу на должности",
+        "usage": "an annual salary · earn a salary",
+        "example": "Mia earns a fixed salary as the bakery manager.",
+        "translation": "Миа управляет пекарней и получает фиксированный оклад."
+      },
+      {
+        "id": "468aaf7ae51540829e7e",
+        "en": "wage",
+        "ru": "оплата труда, например за час работы",
+        "usage": "an hourly wage · the minimum wage",
+        "example": "The weekend assistants earn an hourly wage.",
+        "translation": "Помощникам, которые выходят по выходным, платят по часам."
+      },
+      {
+        "id": "ae8931d8d98050040913",
+        "en": "income",
+        "ru": "денежный доход человека",
+        "usage": "a source of income · household income",
+        "example": "Mia also earns income from teaching evening baking classes.",
+        "translation": "Ещё один источник дохода Мии — вечерние занятия, на которых она учит печь."
+      }
+    ]
+  },
+  {
+    "id": "resign-retire",
+    "level": "B1",
+    "title": "Уйти с работы",
+    "decision": "Resign — самому уйти с должности. Так можно сделать и ради новой работы. Retire обычно означает закончить трудовую карьеру или профессиональные выступления.",
+    "caveat": "При выходе на пенсию человек может одновременно resign from a post и retire. В первом случае важна должность, которую он оставляет, во втором — конец этого этапа карьеры.",
+    "words": [
+      {
+        "id": "ea1243320def6f35a5de",
+        "en": "resign",
+        "ru": "уволиться по своему решению, сложить полномочия",
+        "usage": "resign as director · resign from a post",
+        "example": "Nora resigned as head librarian to take a job at a university.",
+        "translation": "Нора ушла с должности заведующей библиотекой, чтобы устроиться в университет."
+      },
+      {
+        "id": "f58a720d8f002d46a3ed",
+        "en": "retire",
+        "ru": "выйти на пенсию, завершить карьеру",
+        "usage": "retire from teaching · retire at sixty-five",
+        "example": "Her colleague Ben retired after forty years at the same library.",
+        "translation": "Её коллега Бен ушёл на пенсию, проработав в этой библиотеке сорок лет."
+      }
+    ]
+  },
+  {
+    "id": "transform-turn-into-convert",
+    "level": "B2",
+    "title": "Что стало другим?",
+    "decision": "Transform подчёркивает масштаб перемены. Turn into называет результат: чем что-то стало. Convert удобно, когда объекту целенаправленно меняют назначение или формат.",
+    "caveat": "О старом здании уместны все три глагола. С transform опишите, как сильно оно изменилось, с turn into — что там теперь, с convert — под какие нужды его переделали.",
+    "words": [
+      {
+        "id": "68eb548320d3964f854b",
+        "en": "transform",
+        "ru": "сильно изменить облик или характер",
+        "usage": "transform a space · transform something into something",
+        "example": "A wall of windows transformed the dark old garage.",
+        "translation": "Целая стена окон преобразила старый тёмный гараж."
+      },
+      {
+        "id": "2dec41ca88ef3be79616",
+        "en": "turn into",
+        "ru": "превратиться во что-то, стать чем-то другим",
+        "usage": "turn into a meeting place · turn into a problem",
+        "example": "Over the summer, the garage turned into a meeting place for artists.",
+        "translation": "За лето гараж превратился в место встреч художников."
+      },
+      {
+        "id": "e54b6aff3106af18260e",
+        "en": "convert",
+        "ru": "переоборудовать для новой цели или перевести в другой формат",
+        "usage": "convert a garage into a studio · convert a file to PDF",
+        "example": "We converted the garage into a studio with a sink for washing brushes.",
+        "translation": "Мы переоборудовали гараж под студию и установили раковину для мытья кистей."
+      }
+    ]
+  },
+  {
+    "id": "decrease-decline",
+    "level": "B2",
+    "title": "Число уменьшилось или продолжает снижаться?",
+    "decision": "Decrease показывает, что измеримая величина стала меньше. Decline часто выбирают для описания спада или нисходящей тенденции, например в спросе или посещаемости.",
+    "caveat": "О посещаемости можно сказать и attendance decreased, и attendance declined. В значении «снижаться» decline обычно употребляют без прямого дополнения. Decrease может принимать дополнение: decrease the price — снизить цену. У decline an offer другое значение — отклонить предложение.",
+    "words": [
+      {
+        "id": "14547d392d3bea343b4e",
+        "en": "decrease",
+        "ru": "уменьшаться в размере, количестве или величине",
+        "usage": "decrease from ten to six · decrease by four",
+        "example": "After the timetable changed, the number of late buses decreased from ten a week to six.",
+        "translation": "После изменения расписания число опоздавших автобусов сократилось с десяти до шести в неделю."
+      },
+      {
+        "id": "d64b89411ab1b4d3a9bc",
+        "en": "decline",
+        "ru": "снижаться по сравнению с прежним уровнем",
+        "usage": "attendance declined · a steadily declining number",
+        "example": "The number of late buses continued to decline throughout the autumn.",
+        "translation": "Всю осень число опаздывающих автобусов продолжало снижаться."
+      }
+    ]
+  },
+  {
+    "id": "rebuild-restore",
+    "level": "B2",
+    "title": "Отстроить заново или вернуть прежний вид?",
+    "decision": "Rebuild подходит, когда сооружение или его часть строят заново. Restore подчёркивает, что предмету вернули прежний облик или снова привели его в рабочее состояние.",
+    "caveat": "Одно может быть частью другого. Чтобы восстановить старую башню (restore the tower), иногда приходится заново сложить стену (rebuild a wall). Формы rebuild — rebuilt — rebuilt.",
+    "words": [
+      {
+        "id": "a36fd3b6429abfc84376",
+        "en": "rebuild",
+        "ru": "заново построить то, что разрушилось",
+        "usage": "rebuild a wall · rebuild a damaged tower",
+        "example": "After the storm, we rebuilt the tower wall with stones from the ruins.",
+        "translation": "После бури мы заново сложили стену башни из камней, которые нашли среди развалин."
+      },
+      {
+        "id": "75c913ea8812b07ced06",
+        "en": "restore",
+        "ru": "вернуть предмету прежнее состояние или работоспособность",
+        "usage": "restore a clock · restore a building to its former state",
+        "example": "A clockmaker restored the original mechanism, and the tower clock ran again.",
+        "translation": "Часовщик восстановил старый механизм, и башенные часы снова пошли."
+      }
+    ]
+  },
+  {
+    "id": "refuse-decline-deny",
+    "level": "B2",
+    "title": "Как именно человек отказался?",
+    "decision": "Refuse подчёркивает нежелание что-то делать. Decline часто выбирают для вежливого или официального отказа от предложения. Deny передаёт отрицание утверждения.",
+    "caveat": "И refuse, и decline подходят к invitation. Обратите внимание на продолжение: decline to comment — отказаться от комментария, deny saying it — отрицать, что ты это говорил.",
+    "words": [
+      {
+        "id": "508032a36bc896217ed8",
+        "en": "refuse",
+        "ru": "твёрдо отказаться что-то делать",
+        "usage": "refuse to answer · refuse permission",
+        "example": "The director refused to discuss the missing tapes.",
+        "translation": "Режиссёр наотрез отказался обсуждать пропавшие записи."
+      },
+      {
+        "id": "17136e7d8015e601fa2d",
+        "en": "decline",
+        "ru": "отклонить предложение или приглашение",
+        "usage": "decline an invitation · decline to comment",
+        "example": "She also declined our invitation to the studio.",
+        "translation": "Она также отклонила наше приглашение в студию."
+      },
+      {
+        "id": "4f671707eda0be382363",
+        "en": "deny",
+        "ru": "заявить, что обвинение или сообщение неверно",
+        "usage": "deny doing something · deny a claim",
+        "example": "In a letter, she denied removing the tapes.",
+        "translation": "В письме она заявила, что записи забрала не она."
+      }
+    ]
+  },
+  {
+    "id": "convince-persuade",
+    "level": "B2",
+    "title": "Изменить мнение или склонить к действию?",
+    "decision": "Convince удобно, когда нужно, чтобы человек поверил доводу. Persuade часто выбирают, когда беседа привела к конкретному решению или поступку.",
+    "caveat": "Convince someone to do something тоже звучит естественно. Различие в акценте особенно ясно в паре convince someone that… и persuade someone to…",
+    "words": [
+      {
+        "id": "087f6d72f8fd0f63287c",
+        "en": "convince",
+        "ru": "убедить в справедливости мысли",
+        "usage": "convince someone that… · convince someone of something",
+        "example": "The map convinced Lena that the coastal path was shorter.",
+        "translation": "Карта убедила Лену, что тропа вдоль берега короче."
+      },
+      {
+        "id": "455a1019e2f60f0b9051",
+        "en": "persuade",
+        "ru": "склонить человека к решению доводами или уговорами",
+        "usage": "persuade someone to come · persuade someone to try",
+        "example": "Lena persuaded the rest of us to take the coastal path.",
+        "translation": "Лена уговорила остальных пойти по тропе вдоль берега."
+      }
+    ]
+  },
+  {
+    "id": "revenue-profit",
+    "level": "B2",
+    "title": "Выручка и прибыль",
+    "decision": "Revenue описывает деньги, которые бизнес получает от продаж. Profit показывает, сколько остаётся после вычета расходов.",
+    "caveat": "Об одном концерте можно сообщить обе суммы. Даже при большой выручке прибыль может оказаться нулевой, если организация концерта обошлась слишком дорого.",
+    "words": [
+      {
+        "id": "9e8d7e83dce7c5482392",
+        "en": "revenue",
+        "ru": "выручка от продажи товаров или услуг",
+        "usage": "ticket revenue · generate revenue",
+        "example": "Ticket sales brought in five thousand pounds in revenue.",
+        "translation": "Продажа билетов принесла пять тысяч фунтов выручки."
+      },
+      {
+        "id": "37bbece25bfff7cb4bc5",
+        "en": "profit",
+        "ru": "прибыль после вычета расходов",
+        "usage": "make a profit · net profit",
+        "example": "After paying the band and hiring the hall, we made a profit of eight hundred pounds.",
+        "translation": "Когда мы оплатили выступление группы и аренду зала, у нас осталось восемьсот фунтов прибыли."
+      }
+    ]
+  },
+  {
+    "id": "efficient-economical",
+    "level": "B2",
+    "title": "Эффективно или экономно",
+    "decision": "Efficient описывает, какого результата удаётся добиться при затратах времени, сил или энергии. Economical подчёркивает, что вариант требует сравнительно мало денег или других ресурсов.",
+    "caveat": "Один и тот же прибор может быть и efficient, и economical. Но быстрый рабочий процесс всё ещё может дорого обходиться.",
+    "words": [
+      {
+        "id": "09bc1231a3c5e81addff",
+        "en": "efficient",
+        "ru": "эффективный, использующий ресурсы без лишних потерь",
+        "usage": "an efficient process · energy-efficient equipment",
+        "example": "Our new oven is more efficient because it bakes twice as many loaves with the same amount of gas.",
+        "translation": "Наша новая печь эффективнее, потому что при том же расходе газа в ней можно испечь вдвое больше буханок."
+      },
+      {
+        "id": "47bed2cdb834af3b4efe",
+        "en": "economical",
+        "ru": "экономичный, позволяющий меньше расходовать",
+        "usage": "economical to run · an economical choice",
+        "example": "It is more economical to fill the oven than to heat it for a single loaf.",
+        "translation": "Выгоднее загрузить печь полностью, чем разогревать её ради одной буханки."
+      }
+    ]
+  },
+  {
+    "id": "avoid-prevent",
+    "level": "B2",
+    "title": "Избежать или предотвратить",
+    "decision": "Avoid подходит, когда сам обходишь опасность или стараешься чего-то не делать. Prevent описывает меру, благодаря которой нежелательное событие не происходит.",
+    "caveat": "Оба выражения, avoid an accident и prevent an accident, звучат естественно. В первом внимание на том, кому удалось избежать аварии, во втором — на том, что помешало ей случиться.",
+    "words": [
+      {
+        "id": "f4a483336494483b5542",
+        "en": "avoid",
+        "ru": "избежать опасности или нежелательного действия",
+        "usage": "avoid the ice · avoid slipping",
+        "example": "We avoided the icy steps by using the side entrance.",
+        "translation": "Мы вошли через боковой вход, чтобы обойти обледеневшие ступени."
+      },
+      {
+        "id": "a8ff786ff237fbf33219",
+        "en": "prevent",
+        "ru": "предотвратить событие, помешать ему произойти",
+        "usage": "prevent falls · prevent someone from falling",
+        "example": "The caretaker spread sand on the steps to prevent visitors from slipping.",
+        "translation": "Смотритель посыпал ступени песком, чтобы посетители не поскользнулись."
+      }
+    ]
+  },
+  {
+    "id": "discrepancy-contradiction",
+    "level": "C1",
+    "title": "Расхождение в данных или противоречие?",
+    "decision": "Discrepancy указывает, что цифры или версии расходятся и требуют проверки. Contradiction — более сильное утверждение: два высказывания в одном и том же смысле несовместимы.",
+    "caveat": "Расхождение иногда объясняется разным временем измерения или округлением. О contradiction говорите, когда одна версия исключает другую.",
+    "words": [
+      {
+        "id": "6cb8e328a2ad049cbabb",
+        "en": "discrepancy",
+        "ru": "заметное несовпадение между сопоставимыми данными",
+        "usage": "a discrepancy between two counts · explain a discrepancy",
+        "example": "We found a discrepancy of two minutes between the recording and the written log.",
+        "translation": "Мы обнаружили расхождение в две минуты между записью и письменным журналом."
+      },
+      {
+        "id": "aa58c6f841378b21fc05",
+        "en": "contradiction",
+        "ru": "смысловое противоречие между взаимоисключающими утверждениями",
+        "usage": "a contradiction between two claims · a direct contradiction",
+        "example": "The claim that the door stayed shut all night was in direct contradiction to the video of it opening at midnight.",
+        "translation": "Утверждение, что дверь всю ночь была закрыта, прямо противоречило видеозаписи, на которой она открылась в полночь."
+      }
+    ]
+  }
+]
